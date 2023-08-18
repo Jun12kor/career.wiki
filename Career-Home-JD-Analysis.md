@@ -92,7 +92,7 @@
 - Kubernetes 상에서 ML/AI 인프라를 효율적으로 운영한 경험이 있는 분
 
 ---
-## [TmaxAI] 챗봇 서비스 개발 연구원
+## TmaxAI(챗봇 서비스 개발 연구원)
 ### JD
 Super Chat 서비스 기획 및 개발
 
