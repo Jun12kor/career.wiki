@@ -5,7 +5,7 @@
 * 우대사항(Good-to-have)
 
 ---
-## [ESTsoft] 백엔드 개발
+## ESTsoft(백엔드 개발)
 ### JD
 
 ### Requirements
