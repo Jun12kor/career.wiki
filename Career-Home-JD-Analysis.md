@@ -7,8 +7,6 @@
 ---
 ## ESTsoft(백엔드 개발)
 ### JD
-
-### Requirements
 - 신규 AI 서비스 프로젝트 기능을 구현합니다.
 
 - AI 버추얼 휴면 영상 제작 솔루션인 AI Studio Perso 프로젝트 기능을 구현합니다.
