@@ -144,42 +144,157 @@ Super Chat 서비스 기획 및 개발
 - Back-end / Front-end 기초 지식
 
 ---
-## 
+## 에임메드(Python 개발자)
 ### JD
+Python 신입 개발자
+
+-  AI 서비스 연구 및 개발
+- 서비스 운영 및 관리
+- Rest API 개발 및 유지보수
 ### Requirements
+- Python, Django, Flask, Fast API를 사용한 Project 유경험자
+ - RestFul한 API 개발 해보신분
+ - AI Model 학습에 깊은 관심이 있으신 분
+ - 레퍼런스 체크 가능한 GitHub, Notion, Blog 등 포트폴리오 첨부 필수
+ - 희망 연봉 기재 필수
 ### Good-to-have
+- Tensorflow, Pytorch 경험 해보신 분
+- Transformer, Anaconda 경험자
+- 원활한 커뮤니케이션 능력
 ---
-## 
+## 사카드코리아([Graduate] Quantitative Researcher/Analyst)
 ### JD
+Saccade Capital is a proprietary trading firm with offices in Hong Kong, Singapore, Seoul, Dubai and business interests in multiple locations across the globe. We are Electronic Market Makers and Liquidity Providers in various asset classes. There are two main principles that govern our firm:
+
+1. Saccade is a Machine Led company (humans are not at the helm of Saccade’s trading decisions);
+2. We are a People company. We recognize that all we are and will ever be, depend on our People.
+
+These principles leverage on each other and provide a wide range of opportunities, latitude and multidiscipline engagement to technologists, very much unparalleled in the market.
+This role has an extensive reach and must have a self-motivated individual with excellent critical thinking and risk-based approach over technology and operational/market risk matters.
+
+Role attributes:
+- Predictive signal modeling and implementation via machine learning techniques and
+statistical analysis methods;
+- Create and implement mathematical/statistical modeling techniques to new and existing
+trading strategies;
+- Identify and capture new trading opportunities;
+- Automate any remaining human lead trading decisions;
+- Collaborate with Software Engineers on Trading Strategy implementation.
 ### Requirements
+- Python, C++ 11/14 at expert level is a plus;
+- A degree in a top university in a technical discipline. Bachelor’s, Master’s or PhD in any STEM
+course (physics, statistics, computer science, engineering, mathematics) with a focus on
+statistics and/or machine learning;
+- Experience applying machine learning algorithms and traditional statistical algorithms to
+market problems in a timely manner;
+- Experience handling large data sets;
+- Strong problem-solving and statistics skills;
+- Ability to work in large and small teams, very good communication skills and ability to debate own ideas and peers’ ideas in a productive/healthy way.
 ### Good-to-have
+- Python, C++ 11/14 at expert level is a plus;
+     * 인터뷰는 한국어로도 진행 가능합니다.
 ---
-## 
+## 에너닷(데이터 사이언티스트)
 ### JD
+
+- 미래 전력시장의 변화를 대비하여 에너닷에서는 빅데이터 분석과 인공지능 기술을 활용하여 다양한 데이터 기반 서비스를 제공하고 있어요. 에너닷의 데이터 사이언티스트는 신재생에너지 발전소의 핵심 설비들로부터 전송받는 다양한 데이터의  수집, 처리 등을 주도적으로 수행하고 머신러닝 기술뿐만 아니라 서버, 시스템 아키텍처 고도화에 대한 지식과 업무 경험이 필요해요.
+
+- 데이터 싸이언티스트는 현재 전력중개사업의 핵심인 발전량 예측 정산금 제도에 참여한 신재생에너지 집합자원 구성 및 예측 모델 개발 업무를 담당하고, 업무 자동화 시스템 개발과 고도화 프로젝트에 참여하게 돼요. 또한, 발전소 이상탐지와 고장진단에 관련한 지속적인 리서치와 선행 연구 통해 고객에게 더 많은 가치와 편의성을 제공할 수 있는 새로운 서비스 개발을 목표로 해요.
+
+- 에너닷은 그동안 각종 데이터 경진대회 수상, 데이터바우처 지원사업 공급기업 선정, 에너지 비즈니스 아이디어 (BI) 공모전 수상 등 성과와 경험을 바탕으로, 앞으로도 다양한 기업 및 공공기관과의 협력과 기술연구 통해 빠르게 변화하는 신재생에너지 산업은 물론, 전체 전력시장을 위한 새로운 기술을 함께 만들어 가요.
+
+- 태양광발전소 고장진단/이상탐지 알고리즘 개발
+- 전력중개사업 관련 발전량 예측 제도 기술 지원
+- 연구개발 제안서/사업계획서 제출 및 과제 진행
 ### Requirements
+- Linux, AWS, git, SQL 환경 및 아키텍처 경험 및 이해도
+- 기계학습, 딥러닝, 확률 및 통계 개념 및 분석/구현 능력
+- Python 패키지 환경 능통자
+- 컴퓨터공학/산업공학/통계학과 관련 전공자
+- 영어 논문 리서치 능통자
 ### Good-to-have
+- 데이콘, Kaggle등의 데이터 경진대회 수상 경력
+- Python 외 개발언어 능통자
 ---
 ---
-## 
+## 뱅크엑스(백엔드 개발자)
 ### JD
+- 추천 시스템, 검색 시스템 및 API 개발
+- 어플리케이션 백앤드 API 개발
+
+- 어플리케이션 서버 이슈 대응
+
+- (풀스택의 경우) Vue.js Node.js
 ### Requirements
+• Python 개발 경험
+• django/flask/fast api 등의 웹 프레임워크 활용 경험
+• Cloud 환경(AWS, Azure, Naver cloud 등)에서의 개발 및 운영 경험
+• RDB 설계 및 활용 능력 / Nosql 사용 경험
+• CI/CD 및 개발자 플로우에 대한 경험과 지식
+
+* modern php 활용능력 플러스
 ### Good-to-have
+• 파이썬 개발자 우대
+• 관련학과 전공 우대
+
+- (우대) 다양한 개발 관련 기술 스텍에 대한 높은 이해도를 보유하신 풀스텍 개발 가능자
+- (우대) 새로운 분야에 도전하고 싶으신 분.
+
+• 퇴직연금 가입
+• 자유로운 휴가 사용 및 유연근로제
+• 금강산도 식후경! 식사는 회사에서 제공해드려요
+• 퍼포먼스고려 스톡옵션 제공
+
+
 ---
----
-## 
+## 아하랩스(AI Engineer)
 ### JD
+자사에서 개발한 Smart Factory Solution의 서버를 개발하는 업무를 수행합니다. UI Application을 위한 API 제공과, Model을 위한 데이터 변환 및 결과 처리가 주 업무입니다.  모델을 위한 이미지 및 실시간 비디오 처리와 DB설계 업무를 포함합니다.
+*주의* AI모델 개발업무는 포함되지 않습니다.
+
+- 주요업무
+    - Python 서버 개발: Flask를 활용하여 서버 API개발
+    - DB 설계: MongoDB를 활용하여, 솔루션 데이터 관리
+    - 데이터 전처리: Pytorch기반 모델 연동을 위한 데이터 변환 개발
+- 보조업무
+    - 실시간 비디오 스트리밍(RTSP 등) 연동 데이터 처리
+    - 실시간 비디오 스트링을 위한 카메라 연동 작업
+    - 프로덕션 환경을 위한 Server 설치 스크립트 유지보수
 ### Requirements
+• 4년제 대학교 졸업 및 컴퓨터 관련 분야 전공
+• Python 및 Flask에 관한 이해 및 개발 가능
+• MongoDB에 관한 이해 및 개발 가능
+• Docker에 관한 이해 및 개발 가능
+• Pytorch, Tensorflow등 Deep Learning Framework에 관한 이해
 ### Good-to-have
+• Pytorch, Tensorflow등 Deep Learning Framework에 관한 이해
+• 다양한 모델 학습 실험 결과의 관리에 대한 이해
+• MLOps 및 DevOps에 대한 이해나 경험
+• Linux, WSL에 대한 기본 지식
+• 협업툴(Clickup 등) 사용 경험
+
 ---
 ---
-## 
+## 데이터비(백엔드 엔지니어 (Python))
 ### JD
+영어 문법 검사기 ‘엔그램’ 서비스 백엔드 개발
+
 ### Requirements
+- 비동기처리에 대한 이해
+
+- 네트워크 및 웹서비스에 대한 이해
+
+- 텍스트 데이터에 대한 처리 경험
 ### Good-to-have
----
----
-## 
-### JD
-### Requirements
-### Good-to-have
+- REST API에 대한 이해
+
+- 자연어 처리 및 딥러닝 모델에 대한 이해
+
+- RDS SQL에 대한 이해
+
+- Redis 사용경험
+
+- RabbitMQ 메시지큐에 대한 이해
+
+- multi-threadding / multi-processing 개발 경험
 ---
