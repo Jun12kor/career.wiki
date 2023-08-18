@@ -215,7 +215,7 @@ market problems in a timely manner;
 ### Good-to-have
 - 데이콘, Kaggle등의 데이터 경진대회 수상 경력
 - Python 외 개발언어 능통자
----
+
 ---
 ## 뱅크엑스(백엔드 개발자)
 ### JD
@@ -273,7 +273,7 @@ market problems in a timely manner;
 • Linux, WSL에 대한 기본 지식
 • 협업툴(Clickup 등) 사용 경험
 
----
+
 ---
 ## 데이터비(백엔드 엔지니어 (Python))
 ### JD
